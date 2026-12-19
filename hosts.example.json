@@ -1,0 +1,5 @@
+{
+  "windows-pc": { "os": "windows", "reserve_gb": 1.5, "max_need_gb": 12 },
+  "old-macbook": { "os": "mac", "reserve_gb": 1, "max_need_gb": 3 },
+  "linux-box": { "os": "linux", "reserve_gb": 2, "max_need_gb": 24 }
+}
